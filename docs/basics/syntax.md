@@ -95,7 +95,7 @@ while (count < 5) {
 | Category | Operators |
 | :--- | :--- |
 | Assignment | `=`, `:=` |
-| Arithmetic | `+`, `-`, `*`, `/`, `^`, `%` |
+| Arithmetic | `+`, `-`, `*`, `/` |
 | Comparison | `==`, `!=`, `<`, `>`, `<=`, `>=` |
 | Logical | `&&`, <code>&#124;&#124;</code>, `!`, `AND`, `OR`, `NOT` |
 

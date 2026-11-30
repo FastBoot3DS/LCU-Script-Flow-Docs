@@ -9,6 +9,7 @@ This section covers the core building blocks of **Script Flow** (`.sf`) scripts 
 - [Data Types](types.md) — Built-in primitives, entities, world/mission/audio types, and storage modifiers
 - [Variables & Scopes](variables.md) — Declarations, storage modifiers, `Array` vs `CityArray`, and hashes
 - [States & Execution Flow](states.md) — `State` blocks, transitions (`goto`/`return`), `Wait`, and `SpawnScript`
+- [Legacy Actions](legacy-actions.md) — How `_`-prefixed `SLegacyAction` bridges work
 
 ## Anatomy of a Script
 

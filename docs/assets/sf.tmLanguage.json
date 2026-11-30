@@ -141,7 +141,7 @@
                 },
                 {
                     "name": "keyword.operator.arithmetic.sf",
-                    "match": "\\+|\\-|\\*|\\/|\\^|\\%"
+                    "match": "\\+|\\-|\\*|\\/"
                 },
                 {
                     "name": "keyword.operator.logical.sf",
