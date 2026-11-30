@@ -7,3 +7,4 @@ This section covers topics more in depth
 - [Arrays](arrays.md)
 - [CityArrays](city-arrays.md)
 - [Characters](characters.md)
+- [HotSpots](hotspots.md)
