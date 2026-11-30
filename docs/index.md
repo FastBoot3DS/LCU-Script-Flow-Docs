@@ -12,6 +12,7 @@ Documentation for **Script Flow** (`.sf`), the scripting language used in **LEGO
 - **[Keywords](basics/keywords.md)** — Reference for all built-in Script Flow keywords
 - **[Data Types](basics/types.md)** — Primitive types, entities, world/mission/audio types, and storage modifiers
 - **[Specifics](specifics/index.md)** — Deep dives into `Arrays`, `CityArrays`, `Characters`, and `HotSpots`
+- **[Legacy](legacy/index.md)** — `GameScriptContext` (`ScrFunc_*` / `ScrAction_*`) commands used in retail `.sf` scripts
 
 ---
 

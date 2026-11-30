@@ -41,7 +41,6 @@ nav:
       - Keywords: basics/keywords.md
       - Variables & Scopes: basics/variables.md
       - States & Execution Flow: basics/states.md
-      - Legacy Actions: basics/legacy-actions.md
   - Specifics:
       - specifics/index.md
       - Arrays: specifics/arrays.md
@@ -51,3 +50,6 @@ nav:
       - WorldLevels: specifics/world-levels.md
       - Jobs: specifics/jobs.md
       - Gizmos: specifics/gizmos.md
+  - Legacy:
+      - legacy/index.md
+      - Functions & Actions: legacy/functions.md
