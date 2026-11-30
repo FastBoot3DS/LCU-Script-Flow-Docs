@@ -1,33 +1,32 @@
-# Legacy Actions (`_Actions`)
+# Legacy Actions (`ScrAction` / `ScrFunc`)
 
-In retail `.sf` scripts, you will occasionally see actions prefixed with an underscore (`_`), such as `_GetBuildInfo(...)`.
-
-These are handled by **`SLegacyAction`**, which bridges TT Games's older `GameScriptContext` commands (`ScrAction_*` / `ScrFunc_*`) into Script Flow.
-
----
-
-## How They Work
-
-1. **Underscore prefix:** `SLegacyAction` registers the legacy command into Script Flow with `_` prepended to its name (for example, `ScrAction_GetBuildInfo` becomes `_GetBuildInfo()`).
-2. **Single `Text` parameter:** Unlike native `SAction`s with typed parameters, a legacy action always takes a single `Text` string containing all of its arguments:
+In retail `.sf` scripts (such as `ACTIVATING.SF`), you can also call commands from TT Games's **`GameScriptContext`** system (`ScrAction_*` and `ScrFunc_*`) directly alongside native `SAction`s.
 
 ```sf
-_ActionName(Text params);
+if (GetBuildInfo(#Switch))
+{
+    EnableTraffic(MinSpeed=3.0, MaxSpeed=5.0, MaxUniqueModels=0, MaxActive=16);
+}
 ```
 
 ---
 
-## Parameter Parsing
+## Direct Calls (`ScrAction_*` / `ScrFunc_*`)
 
-Inside `SLegacyAction::SplitParams()`, the `Text` string is split into arguments using:
-
-- **Delimiters:** spaces, tabs, or commas (`,`)
-- **Quoted arguments:** wrap arguments containing spaces in single quotes `'...'` inside the `"..."` string
-- **Token limit:** each split argument is capped at 127 characters
+Commands like `GetBuildInfo()`, `EnableTraffic()`, `DisableLegacyMovingTraffic()`, and `CreateTrafficZone()` are called **directly by name** (without any `_` prefix) and commonly use `Param=Value` named arguments and `#Flag` literals:
 
 ```sf
-_GetBuildInfo("arg1 arg2");
-_PlayAnimation("ChaseMcCain 'Idle Loop'");
+CreateTrafficZone(Name=#DisableAllPolice,
+    #Global, Enabled=0, Priority=10,
+    AddVehicleGroup="AllPoliceVehicles", 0.0);
 ```
 
-> **Note:** Because legacy actions bypass Script Flow's normal parameter type checking, the argument count and format depend entirely on the underlying `ScrAction_*` / `ScrFunc_*` implementation.
+---
+
+## `_`-Prefixed `SLegacyAction` Wrappers
+
+`main.nso` also contains `SLegacyAction`, which wraps legacy commands with an underscore (`_`) prefix and takes a single `Text` parameter split on spaces, tabs, or commas (with `'...'` quotes for arguments containing spaces, capped at 127 characters per token):
+
+```sf
+_SomeLegacyCommand("arg1 arg2");
+```
