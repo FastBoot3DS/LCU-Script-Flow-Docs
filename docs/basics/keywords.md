@@ -87,7 +87,7 @@ Word-form logical operators can be used alongside (or instead of) `&&`, `||`, an
 | Keyword | Equivalent | Meaning |
 | :--- | :---: | :--- |
 | `AND` | `&&` | True if both sides are true |
-| `OR` | `\|\|` | True if either side is true |
+| `OR` | <code>&#124;&#124;</code> | True if either side is true |
 | `NOT` | `!` | Negates a boolean condition |
 
 ```sf

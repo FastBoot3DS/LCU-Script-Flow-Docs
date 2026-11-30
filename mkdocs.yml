@@ -1,5 +1,7 @@
 site_name: LCU Script Flow Docs
 site_url: https://fastboot3ds.github.io/LCU-Script-Flow-Docs/
+repo_url: https://github.com/FastBoot3DS/LCU-Script-Flow-Docs
+repo_name: FastBoot3DS/LCU-Script-Flow-Docs
 theme:
   name: material
   palette:
@@ -8,6 +10,8 @@ theme:
     - navigation.tabs
     - navigation.indexes
     - navigation.sections
+    - navigation.footer
+    - navigation.top
     - content.code.copy
     - search.highlight
 
