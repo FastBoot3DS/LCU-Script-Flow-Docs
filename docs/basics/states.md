@@ -48,10 +48,7 @@ Init();
 | Keyword | Behavior |
 | :--- | :--- |
 | `goto` | Jumps execution to the target `State` |
-| `gosub` | Calls a `State` as a subroutine and resumes when it returns |
-| `next` | Moves to the next state in order |
-| `previous` | Moves to the previous state in order |
-| `return` | Returns from a `gosub` state or `Function` |
+| `return` | Exits a `Function` (optionally returning a value) |
 
 ---
 

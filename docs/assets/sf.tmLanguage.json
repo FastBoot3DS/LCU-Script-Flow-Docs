@@ -85,7 +85,7 @@
             "patterns": [
                 {
                     "name": "keyword.control.sf",
-                    "match": "\\b(?i:State|Function|returns|Conditions|Actions|if|elseif|else|while|goto|gosub|next|previous|wait|return)\\b"
+                    "match": "\\b(?i:State|Function|returns|Conditions|Actions|if|elseif|else|while|goto|wait|return)\\b"
                 },
                 {
                     "name": "keyword.operator.logical.sf",

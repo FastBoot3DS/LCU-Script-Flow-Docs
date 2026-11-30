@@ -38,11 +38,8 @@ Function Add(Number a, Number b) returns Number {
 | Keyword | Purpose |
 | :--- | :--- |
 | `goto` | Transitions execution to another `State` |
-| `gosub` | Calls another `State` as a subroutine and returns when it finishes |
-| `next` | Advances to the next state |
-| `previous` | Returns to the previous state |
 | `wait` | Pauses/yields script execution for a `Number` of seconds (or one frame if omitted) |
-| `return` | Exits a `Function` (optionally returning a value) or state subroutine |
+| `return` | Exits a `Function` (optionally returning a value) |
 
 ```sf
 State Intro() {

@@ -25,7 +25,7 @@ Position pos(cPlayer1.GetPosition());
 
 State Init() {
     Actions {
-        vCar = CreateAIVehicle("Hero", "Enforcer", pos, 0);
+        vCar = CreateAIVehicle("Hero", "Enforcer", #Driver, pos, 0);
         cPlayer1.EnterVehicle(vCar);
     }
 }

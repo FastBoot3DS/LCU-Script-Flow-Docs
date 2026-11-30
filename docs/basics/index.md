@@ -8,7 +8,7 @@ This section covers the core building blocks of **Script Flow** (`.sf`) scripts 
 - [Keywords](keywords.md) — Reference for all built-in Script Flow keywords
 - [Data Types](types.md) — Built-in primitives, entities, world/mission/audio types, and storage modifiers
 - [Variables & Scopes](variables.md) — Declarations, storage modifiers, `Array` vs `CityArray`, and hashes
-- [States & Execution Flow](states.md) — `State` blocks, transitions (`goto`/`gosub`), `Wait`, and `SpawnScript`
+- [States & Execution Flow](states.md) — `State` blocks, transitions (`goto`/`return`), `Wait`, and `SpawnScript`
 
 ## Anatomy of a Script
 
@@ -23,7 +23,7 @@ Position pos(cPlayer1.GetPosition());
 // State definition
 State Init() {
     Actions {
-        vCar = CreateAIVehicle("Hero", "Enforcer", pos, 0);
+        vCar = CreateAIVehicle("Hero", "Enforcer", #Driver, pos, 0);
         cPlayer1.EnterVehicle(vCar);
     }
 }

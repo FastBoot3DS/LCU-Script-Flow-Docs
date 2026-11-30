@@ -52,7 +52,7 @@ Debug Bool showInfo(true);
 ```sf
 State WaitForPlayer() {
     Conditions {
-        if (cPlayer1.IsInVehicle()) {
+        if (cPlayer1.GetVehicle()) {
             goto DriveState;
         }
     }
