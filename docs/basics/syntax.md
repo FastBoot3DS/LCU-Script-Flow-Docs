@@ -90,6 +90,17 @@ while (count < 5) {
 }
 ```
 
+!!! tip "For Loops"
+
+    For some reason SF does no include a keyword to iterate over indexes / objects in a loop instead use a while loop with an increasing index
+    ```sf
+    Number i(0);
+    while (i < arr.Size()) {
+        // ...
+        i = i + 1;
+    }
+    ```
+
 ## Operators
 
 | Category | Operators |
