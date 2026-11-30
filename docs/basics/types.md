@@ -14,8 +14,8 @@
 | `Array` | `27` | `SVarArray` | Typed dynamic array, `Max 255 items` (0–255 — the 256th item wraps uint8_t back to 0) |
 | `CityArray` | `39` | `SVarCityArray` | City / job-shared array |
 
-> **Note:** 
-> (Internal/special SCmdParams IDs: 0 = Void, 1 = Any / polymorphic target, 7 = Wildcard / variadic #Flag list.)
+!!! note 
+    (Internal/special SCmdParams IDs: 0 = Void, 1 = Any / polymorphic target, 7 = Wildcard / variadic #Flag list.)
 
 ## Entities
 
