@@ -11,7 +11,7 @@ The `HotSpot` type (ID `34`) is used to define interactive areas that can trigge
 | `Position()` | `HotSpot` | `Position` | Retrieves the position of the specified `HotSpot`. |
 | `Text()` | `HotSpot` | `Text` | Retrieves the name of the specified `HotSpot`. |
 
-## Properties
+## Actions and Checks
 
 | Action | Inputs | Output | Description |
 | :--- | :--- | :--- | :--- |

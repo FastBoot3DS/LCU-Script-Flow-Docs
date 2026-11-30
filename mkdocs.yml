@@ -47,3 +47,6 @@ nav:
       - CityArrays: specifics/city-arrays.md
       - Characters: specifics/characters.md
       - HotSpots: specifics/hotspots.md
+      - WorldLevels: specifics/world-levels.md
+      - Jobs: specifics/jobs.md
+      - Gizmos: specifics/gizmos.md

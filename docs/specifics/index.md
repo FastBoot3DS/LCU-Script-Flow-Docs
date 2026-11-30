@@ -8,3 +8,6 @@ This section covers topics more in depth
 - [CityArrays](city-arrays.md)
 - [Characters](characters.md)
 - [HotSpots](hotspots.md)
+- [WorldLevels](world-levels.md)
+- [Jobs](jobs.md)
+- [Gizmos](gizmos.md)
