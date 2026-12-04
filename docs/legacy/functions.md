@@ -224,7 +224,7 @@ Returns `1.0` if all passed `#Flag` tags match the current build (and `0.0` othe
 
 ---
 
-## Examples (from Retail `ACTIVATING.SF`)
+## Examples (from `ACTIVATING.SF`)
 
 ```sf
 Function SetupTraffic()

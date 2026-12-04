@@ -18,6 +18,9 @@ theme:
 markdown_extensions:
   - admonition
   - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.highlight:
       anchor_linenums: true
   - pymdownx.superfences:
@@ -39,6 +42,7 @@ nav:
   - Home: index.md
   - About:
       - about/index.md
+      - Community: about/community.md
   - The Basics:
       - basics/index.md
       - Data Types: basics/types.md
