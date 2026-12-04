@@ -6,11 +6,17 @@ This section covers topics more in depth
 
     Any action whose first input is a type (such as `Character`, `Vehicle`, `Job`, `Gizmo`, `HotSpot`, or `Array`) can also be called as a member method on a variable of that type — stripping any `Type_` prefix:
 
-    ```sf
-    // These two are equivalent:
-    Vehicle_GetClass(vCar);
-    vCar.GetClass();
-    ```
+    === "Member Method"
+
+        ```sf
+        vCar.GetClass();
+        ```
+
+    === "Global Action"
+
+        ```sf
+        Vehicle_GetClass(vCar);
+        ```
 
 !!! note "Hashing Text Identifiers"
 
