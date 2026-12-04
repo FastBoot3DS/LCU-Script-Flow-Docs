@@ -56,6 +56,7 @@ nav:
       - WorldLevels: specifics/world-levels.md
       - Jobs: specifics/jobs.md
       - Gizmos: specifics/gizmos.md
+      - Audio: specifics/audio.md
   - Legacy:
       - legacy/index.md
       - Functions & Actions: legacy/functions.md
