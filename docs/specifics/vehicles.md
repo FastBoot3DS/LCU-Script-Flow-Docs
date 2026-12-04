@@ -44,7 +44,7 @@ The `Vehicle` type (ID `9`, internal type `ApiVehicle*`) represents a vehicle ob
 | Action | Inputs | Output | Description |
 | :--- | :--- | :--- | :--- |
 | `Vehicle_GetDriver()` | `Vehicle` | `Character` | Returns the current driver `Character` |
-| `Vehicle_GetOccupant()` | `Vehicle`, `Text` seat | `Character` | Returns the occupant in the specified seat |
+| `Vehicle_GetOccupant()` | `Vehicle`, `Text` seat | `Character` | Returns the occupant in `seat` (see [Vehicle Seats](../reference/vehicle-seats.md)) |
 | `Vehicle_HasOccupant()` | `Vehicle`, `Character` char | `Bool` | Returns `true` if `char` is inside the vehicle |
 | `Vehicle_AssignCharacter()` | `Vehicle`, `Text` charName | — | Assigns a character to the vehicle |
 | `Vehicle_SetLocked()` | `Vehicle`, `Bool` locked | — | Locks or unlocks all seats on the vehicle |

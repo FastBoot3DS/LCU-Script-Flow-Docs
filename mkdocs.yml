@@ -63,5 +63,7 @@ nav:
       - reference/index.md
       - Vehicle Types & SubTypes: reference/vehicle-types.md
       - Vehicle Colours: reference/vehicle-colours.md
+      - Vehicle Seats: reference/vehicle-seats.md
       - Character Types & SubTypes: reference/character-types.md
       - HotSpot Icons: reference/hotspot-icons.md
+      - "Common #Flags": reference/flags.md

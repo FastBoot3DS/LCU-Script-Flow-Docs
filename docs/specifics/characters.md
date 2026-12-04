@@ -14,7 +14,7 @@ The `Character` type (ID `8`, internal type `ApiCharacter*`) represents an in-ga
 | `NearestPlayer()` | `Position` pos | `Character` | Returns the closest player `Character` to `pos` |
 | `GetPartyMember()` | `Number` index | `Character` | Returns a party member by index |
 | `Vehicle_GetDriver()` | `Vehicle` v | `Character` | Returns the current driver of `v` |
-| `Vehicle_GetOccupant()` | `Vehicle` v, `Text` seat | `Character` | Returns the occupant in `seat` |
+| `Vehicle_GetOccupant()` | `Vehicle` v, `Text` seat | `Character` | Returns the occupant in `seat` (see [Vehicle Seats](../reference/vehicle-seats.md)) |
 
 ### `CreateAICharacter()`
 ```sf
