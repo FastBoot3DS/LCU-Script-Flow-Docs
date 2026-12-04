@@ -1,0 +1,2601 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fastboot3ds.github.io/LCU-Script-Flow-Docs/legacy/functions/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../../reference/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Functions & Actions - LCU Script Flow Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#legacy-functions-scrfunc-scraction" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="LCU Script Flow Docs" class="md-header__button md-logo" aria-label="LCU Script Flow Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            LCU Script Flow Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Functions & Actions
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/FastBoot3DS/LCU-Script-Flow-Docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    FastBoot3DS/LCU-Script-Flow-Docs
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  About
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../basics/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  The Basics
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../specifics/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Specifics
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Legacy
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../reference/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="LCU Script Flow Docs" class="md-nav__button md-logo" aria-label="LCU Script Flow Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    LCU Script Flow Docs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/FastBoot3DS/LCU-Script-Flow-Docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    FastBoot3DS/LCU-Script-Flow-Docs
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../about/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/community/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Community
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../basics/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Basics
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    The Basics
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics/types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Types
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics/syntax/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Syntax
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics/keywords/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keywords
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics/variables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables & Scopes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics/states/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    States & Execution Flow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../specifics/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Specifics
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Specifics
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/arrays/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arrays
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/city-arrays/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CityArrays
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/characters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Characters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/vehicles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vehicles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/hotspots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HotSpots
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/world-levels/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    WorldLevels
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/jobs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jobs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/gizmos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gizmos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/audio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Legacy
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Legacy
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Functions & Actions
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Functions & Actions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#traffic-ai-networks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Traffic &amp; AI Networks
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#characters-party-combat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Characters, Party &amp; Combat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#camera-cutscenes-ui" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Camera, Cutscenes &amp; UI
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#world-addons-audio-misc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        World, AddOns, Audio &amp; Misc
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#legacy-actions-scraction_" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Legacy Actions (ScrAction_*)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Legacy Actions (ScrAction_*)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#movement-combat-character-actions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Movement, Combat &amp; Character Actions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#addons-activities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AddOns &amp; Activities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#world-gizmos-checks-misc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        World, Gizmos, Checks &amp; Misc
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getbuildinfo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GetBuildInfo()
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples-from-activatingsf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples (from ACTIVATING.SF)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../reference/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/vehicle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vehicle Types & SubTypes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/vehicle-colours/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vehicle Colours
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/vehicle-seats/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vehicle Seats
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/character-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Character Types & SubTypes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/hotspot-icons/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HotSpot Icons
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/flags/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Common #Flags
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#traffic-ai-networks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Traffic &amp; AI Networks
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#characters-party-combat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Characters, Party &amp; Combat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#camera-cutscenes-ui" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Camera, Cutscenes &amp; UI
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#world-addons-audio-misc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        World, AddOns, Audio &amp; Misc
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#legacy-actions-scraction_" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Legacy Actions (ScrAction_*)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Legacy Actions (ScrAction_*)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#movement-combat-character-actions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Movement, Combat &amp; Character Actions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#addons-activities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AddOns &amp; Activities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#world-gizmos-checks-misc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        World, Gizmos, Checks &amp; Misc
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getbuildinfo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GetBuildInfo()
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples-from-activatingsf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples (from ACTIVATING.SF)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="legacy-functions-scrfunc-scraction">Legacy Functions (<code>ScrFunc</code> / <code>ScrAction</code>)</h1>
+<p>Alongside native <code>SAction</code>s, Script Flow (<code>.sf</code>) scripts can call global functions from TT Games's <code>GameScriptContext</code> system (<code>ScrFunc_*</code> and <code>ScrAction_*</code>).</p>
+<p>Unlike native <code>SAction</code>s, these functions parse arguments dynamically via <code>cParseContextItem</code> and often accept <code>Name=Value</code> named parameters and <code>#Flag</code> literals (see <a href="../">Legacy Overview</a>).</p>
+<hr />
+<h2 id="traffic-ai-networks">Traffic &amp; AI Networks</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Action</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>CreateTrafficZone()</code></td>
+<td style="text-align: left;">Creates a traffic zone with area, priority, and vehicle group weights</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DestroyTrafficZone()</code></td>
+<td style="text-align: left;">Destroys a traffic zone</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>EnableTraffic()</code></td>
+<td style="text-align: left;">Enables ambient traffic with speed and active-count settings</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DisableTraffic()</code></td>
+<td style="text-align: left;">Disables ambient traffic</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DisableLegacyMovingTraffic()</code></td>
+<td style="text-align: left;">Disables legacy moving traffic</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AddTrafficVehicleModel()</code></td>
+<td style="text-align: left;">Registers a vehicle model for traffic spawning</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AddOptionalCommonTrafficVehicleModels()</code></td>
+<td style="text-align: left;">Registers optional common traffic vehicle models</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RemoveTrafficVehicleModel()</code></td>
+<td style="text-align: left;">Removes a vehicle model from traffic spawning</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>EnableTrafficVehicleModel()</code></td>
+<td style="text-align: left;">Enables or disables a traffic vehicle model</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ClearTrafficVehicleModels()</code></td>
+<td style="text-align: left;">Clears registered traffic vehicle models</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AddVehicleToTrafficNetwork()</code></td>
+<td style="text-align: left;">Adds a vehicle to the traffic network</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RemoveVehicleFromTrafficNetwork()</code></td>
+<td style="text-align: left;">Removes a vehicle from the traffic network</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>EnableAINetworkByArea()</code></td>
+<td style="text-align: left;">Enables an AI navigation network within an area</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ChangeEdgeGroup()</code></td>
+<td style="text-align: left;">Updates an AI navigation edge group</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ChangeNodeGroup()</code></td>
+<td style="text-align: left;">Updates an AI navigation node group</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="characters-party-combat">Characters, Party &amp; Combat</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Action</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>ActivateChar()</code></td>
+<td style="text-align: left;">Activates a character</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DeactivateChar()</code></td>
+<td style="text-align: left;">Deactivates a character</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GetCharacterName()</code></td>
+<td style="text-align: left;">Gets a character's name</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GetCharacterFlags()</code></td>
+<td style="text-align: left;">Reads character flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetCharacterFlags()</code></td>
+<td style="text-align: left;">Sets character flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ClearCharacterFlags()</code></td>
+<td style="text-align: left;">Clears character flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ReleaseCharacterFlags()</code></td>
+<td style="text-align: left;">Releases character flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetCharacterInfo()</code></td>
+<td style="text-align: left;">Updates character info</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetCharacterAttachment()</code></td>
+<td style="text-align: left;">Attaches an object to a character</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetHitPoints()</code></td>
+<td style="text-align: left;">Sets character hit points</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetInvulnerable()</code></td>
+<td style="text-align: left;">Toggles invulnerability</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Kill()</code></td>
+<td style="text-align: left;">Kills the target character</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SnapToPosition()</code></td>
+<td style="text-align: left;">Snaps a character to a position</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>OverrideAnimation()</code></td>
+<td style="text-align: left;">Overrides a character's animation</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetAnimationLayers()</code></td>
+<td style="text-align: left;">Configures animation layers</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DisableAvoidance()</code></td>
+<td style="text-align: left;">Disables character avoidance</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ClearLastSafePosition()</code></td>
+<td style="text-align: left;">Clears the stored last safe position</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>InParty()</code></td>
+<td style="text-align: left;">Checks if a character is in the party</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PlayerCount()</code></td>
+<td style="text-align: left;">Returns the active player count</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GetClosestPlayer()</code></td>
+<td style="text-align: left;">Finds the closest player</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GetPartyFollowPlayerOffset()</code></td>
+<td style="text-align: left;">Gets party follow offset for a player</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>TagCharacter()</code></td>
+<td style="text-align: left;">Tags a character</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetMy()</code></td>
+<td style="text-align: left;">Sets context target (<code>my</code>) reference</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetOpponent()</code></td>
+<td style="text-align: left;">Sets combat opponent</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetMoveTarget()</code></td>
+<td style="text-align: left;">Sets AI movement target</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetShootTarget()</code></td>
+<td style="text-align: left;">Sets AI shooting target</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RegisterBrawler()</code></td>
+<td style="text-align: left;">Registers a brawler AI</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AllowOpponentManagerSelection()</code></td>
+<td style="text-align: left;">Enables/disables opponent manager selection</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RegisterOpponentManagerAttacker()</code></td>
+<td style="text-align: left;">Registers an attacker with the opponent manager</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetKrawlieGroupFlags()</code></td>
+<td style="text-align: left;">Sets Krawlie group flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ClearKrawlieGroupFlags()</code></td>
+<td style="text-align: left;">Clears Krawlie group flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetKrawlieSpawnerFlags()</code></td>
+<td style="text-align: left;">Sets Krawlie spawner flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ClearKrawlieSpawnerFlags()</code></td>
+<td style="text-align: left;">Clears Krawlie spawner flags</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="camera-cutscenes-ui">Camera, Cutscenes &amp; UI</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Action</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>PlayCutScene()</code></td>
+<td style="text-align: left;">Plays a cutscene</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CutScenePlaying()</code></td>
+<td style="text-align: left;">Checks if a cutscene is currently playing</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>WaitForCutSceneToEnd()</code></td>
+<td style="text-align: left;">Yields until the current cutscene finishes</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MiniCutPlaying()</code></td>
+<td style="text-align: left;">Checks if a minicut is currently playing</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>WaitForMiniCutToEnd()</code></td>
+<td style="text-align: left;">Yields until the current minicut finishes</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetCameraRail()</code></td>
+<td style="text-align: left;">Sets a camera rail</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetCameraRoll()</code></td>
+<td style="text-align: left;">Sets camera roll</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetCameraVolume()</code></td>
+<td style="text-align: left;">Sets a camera volume</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetIgnoreCamVolumes()</code></td>
+<td style="text-align: left;">Toggles ignoring camera volumes</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetSplitAreaSettings()</code></td>
+<td style="text-align: left;">Configures split-screen area settings</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DrawBossHitPoints()</code></td>
+<td style="text-align: left;">Draws boss health UI</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DrawDoorMarker()</code></td>
+<td style="text-align: left;">Draws a door marker</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ActivateHint()</code></td>
+<td style="text-align: left;">Activates a gameplay hint</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetMessage()</code></td>
+<td style="text-align: left;">Sets an on-screen message</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetFlowInterfaceFlags()</code></td>
+<td style="text-align: left;">Sets UI flow interface flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ClearFlowInterfaceFlags()</code></td>
+<td style="text-align: left;">Clears UI flow interface flags</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="world-addons-audio-misc">World, AddOns, Audio &amp; Misc</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Action</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>FreePlay()</code></td>
+<td style="text-align: left;">Checks or toggles Free Play mode</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PlaySFX()</code></td>
+<td style="text-align: left;">Plays a sound effect</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AddVfx()</code></td>
+<td style="text-align: left;">Spawns a visual effect</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetLEDObjectVisible()</code></td>
+<td style="text-align: left;">Toggles LED object visibility</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetCheckPoint()</code></td>
+<td style="text-align: left;">Sets a checkpoint</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetStreamingLevelInfo()</code></td>
+<td style="text-align: left;">Updates streaming level info</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetGizmoFlags()</code></td>
+<td style="text-align: left;">Sets gizmo flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ClearGizmoFlags()</code></td>
+<td style="text-align: left;">Clears gizmo flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetSpecialObjFlags()</code></td>
+<td style="text-align: left;">Sets special object flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ClearSpecialObjFlags()</code></td>
+<td style="text-align: left;">Clears special object flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SetBlockTypes()</code></td>
+<td style="text-align: left;">Sets block types</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>IncrementMiniKitCounter()</code></td>
+<td style="text-align: left;">Increments the minikit counter</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GetVehicleInfo()</code></td>
+<td style="text-align: left;">Gets vehicle info</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GetVehicleName()</code></td>
+<td style="text-align: left;">Gets a vehicle's name</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GetLocatorFromSetIndex()</code></td>
+<td style="text-align: left;">Gets a locator from a locator set by index</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AddAdditionalResident()</code></td>
+<td style="text-align: left;">Adds an additional resident resource</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CreateTargetAddOn()</code></td>
+<td style="text-align: left;">Creates a target AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FindCreatureAddon()</code></td>
+<td style="text-align: left;">Finds a creature AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FindLevelAddon()</code></td>
+<td style="text-align: left;">Finds a level AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FindScriptAddon()</code></td>
+<td style="text-align: left;">Finds a script AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CreatureAddonExists()</code></td>
+<td style="text-align: left;">Checks if a creature AddOn exists</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>LevelAddonExists()</code></td>
+<td style="text-align: left;">Checks if a level AddOn exists</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ScriptAddonExists()</code></td>
+<td style="text-align: left;">Checks if a script AddOn exists</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SendToScriptLevelAddOn()</code></td>
+<td style="text-align: left;">Sends a message to a script level AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>IntegerToText()</code></td>
+<td style="text-align: left;">Converts an integer to <code>Text</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ResetContext()</code></td>
+<td style="text-align: left;">Resets the script context</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PrintFrame()</code></td>
+<td style="text-align: left;">Prints debug frame info</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DebugDisablePostEffects()</code></td>
+<td style="text-align: left;">Disables post-processing effects (debug)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="legacy-actions-scraction_">Legacy Actions (<code>ScrAction_*</code>)</h2>
+<h3 id="movement-combat-character-actions">Movement, Combat &amp; Character Actions</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Action</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>IAm()</code></td>
+<td style="text-align: left;">Sets character AI/identity state</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>IAmVariant()</code></td>
+<td style="text-align: left;">Sets character AI/identity variant</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MoveToTarget()</code></td>
+<td style="text-align: left;">Moves toward a target</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MoveAwayFromTarget()</code></td>
+<td style="text-align: left;">Moves away from a target</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FaceTarget()</code></td>
+<td style="text-align: left;">Turns to face a target</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>JumpToTarget()</code></td>
+<td style="text-align: left;">Jumps toward a target</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ShootAtTarget()</code></td>
+<td style="text-align: left;">Shoots at a target</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MeleeTarget()</code></td>
+<td style="text-align: left;">Performs a melee attack on a target</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MeleeShootTarget()</code></td>
+<td style="text-align: left;">Performs a combined melee/shoot attack</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ThrowItemAtTarget()</code></td>
+<td style="text-align: left;">Throws an item at a target</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PlayAnimation()</code></td>
+<td style="text-align: left;">Plays an animation</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PlaySpecialMove()</code></td>
+<td style="text-align: left;">Plays a special move</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>InAnimation()</code></td>
+<td style="text-align: left;">Checks if playing an animation</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>InContext()</code></td>
+<td style="text-align: left;">Checks if in a given context</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BeenHit()</code></td>
+<td style="text-align: left;">Checks if hit</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PressButton()</code></td>
+<td style="text-align: left;">Simulates or checks a button press</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ManageItem()</code></td>
+<td style="text-align: left;">Equips, gives, or removes an item</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>HasItem()</code></td>
+<td style="text-align: left;">Checks if holding an item</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ManageTakeOver()</code></td>
+<td style="text-align: left;">Manages character takeover</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MechCharacterCodeCutOut()</code></td>
+<td style="text-align: left;">Triggers code cutout on a mech character</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ScaleOverride()</code></td>
+<td style="text-align: left;">Overrides character scale</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GetCharacterInfo()</code></td>
+<td style="text-align: left;">Queries character info</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>EmitCoins()</code></td>
+<td style="text-align: left;">Emits studs/coins</td>
+</tr>
+</tbody>
+</table>
+<h3 id="addons-activities">AddOns &amp; Activities</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Action</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>AddOn()</code></td>
+<td style="text-align: left;">Runs/references an AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CharacterAddOn()</code></td>
+<td style="text-align: left;">Runs/references a character AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>LevelAddOn()</code></td>
+<td style="text-align: left;">Runs/references a level AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ScriptLevelAddOn()</code></td>
+<td style="text-align: left;">Runs/references a script level AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CreateAddOn()</code></td>
+<td style="text-align: left;">Creates an AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CreateCharacterAddOn()</code></td>
+<td style="text-align: left;">Creates a character AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CreateLevelAddOn()</code></td>
+<td style="text-align: left;">Creates a level AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DestroyAddOn()</code></td>
+<td style="text-align: left;">Destroys an AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DestroyCharacterAddOn()</code></td>
+<td style="text-align: left;">Destroys a character AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DestroyLevelAddOn()</code></td>
+<td style="text-align: left;">Destroys a level AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SendToAddOn()</code></td>
+<td style="text-align: left;">Sends a message to an AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SendToCharacterAddOn()</code></td>
+<td style="text-align: left;">Sends a message to a character AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SendToLevelAddOn()</code></td>
+<td style="text-align: left;">Sends a message to a level AddOn</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>WaitForAddOnComplete()</code></td>
+<td style="text-align: left;">Waits until an AddOn completes</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>WaitForAddOnCondition()</code></td>
+<td style="text-align: left;">Waits for an AddOn condition</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CreateActivity()</code></td>
+<td style="text-align: left;">Creates an activity</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RunActivities()</code></td>
+<td style="text-align: left;">Runs activities</td>
+</tr>
+</tbody>
+</table>
+<h3 id="world-gizmos-checks-misc">World, Gizmos, Checks &amp; Misc</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Action</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>GetBuildInfo()</code></td>
+<td style="text-align: left;">Checks build/platform info (e.g. <code>#Switch</code>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BeenToLevel()</code></td>
+<td style="text-align: left;">Checks if a level has been visited</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GetCheckPoint()</code></td>
+<td style="text-align: left;">Gets checkpoint state</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GetMessage()</code></td>
+<td style="text-align: left;">Checks/gets a message</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GetGizmoFlags()</code></td>
+<td style="text-align: left;">Reads gizmo flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>WaitForGizmoFlags()</code></td>
+<td style="text-align: left;">Waits for gizmo flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GizmoInteract()</code></td>
+<td style="text-align: left;">Interacts with a gizmo</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CanUseGizmo()</code></td>
+<td style="text-align: left;">Checks if a gizmo can be used</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GoThroughDoor()</code></td>
+<td style="text-align: left;">Sends character through a door</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GetSpecialObjFlags()</code></td>
+<td style="text-align: left;">Reads special object flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GetKrawlieGroupFlags()</code></td>
+<td style="text-align: left;">Reads Krawlie group flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GetKrawlieSpawnerFlags()</code></td>
+<td style="text-align: left;">Reads Krawlie spawner flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GetFlowInterfaceFlags()</code></td>
+<td style="text-align: left;">Reads UI flow interface flags</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Range()</code></td>
+<td style="text-align: left;">Checks distance/range condition</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>InVolume()</code></td>
+<td style="text-align: left;">Checks if inside a volume</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>InDirection()</code></td>
+<td style="text-align: left;">Checks facing/direction condition</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Random()</code></td>
+<td style="text-align: left;">Random check/value</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Wait()</code></td>
+<td style="text-align: left;">Waits for a duration or condition</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ShakeCamera()</code></td>
+<td style="text-align: left;">Triggers camera shake</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ScreenWrite()</code></td>
+<td style="text-align: left;">Writes debug text to screen</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>NeedHelpWithTriggers()</code></td>
+<td style="text-align: left;">Checks if trigger help is needed</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>HelpWithTriggers()</code></td>
+<td style="text-align: left;">Displays trigger help</td>
+</tr>
+</tbody>
+</table>
+<h3 id="getbuildinfo"><code>GetBuildInfo()</code></h3>
+<pre class="language-sf"><code>Number GetBuildInfo(#Flag, ...);
+
+// Example:
+if (GetBuildInfo(#Switch))
+{
+    EnableTraffic(MinSpeed=3.0, MaxSpeed=5.0, MaxUniqueModels=0, MaxActive=16);
+}</code></pre>
+<p>Returns <code>1.0</code> if all passed <code>#Flag</code> tags match the current build (and <code>0.0</code> otherwise). Supported tags in <code>main.nso</code> (<code>0x7100cdcd38</code>) include:</p>
+<ul>
+<li><strong>Platforms:</strong> <code>#Switch</code>, <code>#NX</code>, <code>#WiiU</code>, <code>#PS4</code>, <code>#PS3</code>, <code>#XboxOne</code>, <code>#PC</code>, <code>#DX11</code></li>
+<li><strong>Build types:</strong> <code>#Master</code>, <code>#Debug</code>, <code>#Demo</code></li>
+</ul>
+<hr />
+<h2 id="examples-from-activatingsf">Examples (from <code>ACTIVATING.SF</code>)</h2>
+<pre class="language-sf"><code>Function SetupTraffic()
+{
+    DisableLegacyMovingTraffic();
+
+    if (GetBuildInfo(#Switch))
+    {
+        EnableTraffic(MinSpeed=3.0, MaxSpeed=5.0, MaxUniqueModels=0, MaxActive=16);
+    }
+    else
+    {
+        EnableTraffic(MinSpeed=3.0, MaxSpeed=5.0, MaxUniqueModels=0, MaxActive=24);
+    }
+}
+
+Function CreateTrafficZones()
+{
+    CreateTrafficZone(Name=#DisableAllPolice,
+        #Global, Enabled=0, Priority=10,
+        AddVehicleGroup="AllPoliceVehicles", 0.0);
+
+    CreateTrafficZone(Name=#Pursuers,
+        #Global, Priority=100);
+}</code></pre>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Legacy (ScrFunc / ScrAction)">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Legacy (ScrFunc / ScrAction)
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../reference/" class="md-footer__link md-footer__link--next" aria-label="Next: Reference">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Reference
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.indexes", "navigation.sections", "navigation.footer", "navigation.top", "content.code.copy", "content.tabs.link", "search.highlight"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/shiki-sf.js"></script>
+      
+    
+  </body>
+</html>

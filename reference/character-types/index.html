@@ -1,0 +1,4030 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://fastboot3ds.github.io/LCU-Script-Flow-Docs/reference/character-types/">
+      
+      
+        <link rel="prev" href="../vehicle-seats/">
+      
+      
+        <link rel="next" href="../hotspot-icons/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Character Types & SubTypes - LCU Script Flow Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#character-types-subtypes" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="LCU Script Flow Docs" class="md-header__button md-logo" aria-label="LCU Script Flow Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            LCU Script Flow Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Character Types & SubTypes
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/FastBoot3DS/LCU-Script-Flow-Docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    FastBoot3DS/LCU-Script-Flow-Docs
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  About
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../basics/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  The Basics
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../specifics/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Specifics
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../legacy/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Legacy
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="LCU Script Flow Docs" class="md-nav__button md-logo" aria-label="LCU Script Flow Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    LCU Script Flow Docs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/FastBoot3DS/LCU-Script-Flow-Docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    FastBoot3DS/LCU-Script-Flow-Docs
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../about/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/community/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Community
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../basics/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Basics
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    The Basics
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics/types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Types
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics/syntax/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Syntax
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics/keywords/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keywords
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics/variables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables & Scopes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics/states/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    States & Execution Flow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../specifics/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Specifics
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Specifics
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/arrays/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arrays
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/city-arrays/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CityArrays
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/characters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Characters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/vehicles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vehicles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/hotspots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HotSpots
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/world-levels/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    WorldLevels
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/jobs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jobs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/gizmos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gizmos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../specifics/audio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../legacy/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Legacy
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Legacy
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../legacy/functions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Functions & Actions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vehicle-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vehicle Types & SubTypes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vehicle-colours/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vehicle Colours
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vehicle-seats/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vehicle Seats
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Character Types & SubTypes
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Character Types & SubTypes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#player" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Player
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#airportstaff" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AirportStaff
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#animatronics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Animatronics
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#astronaut" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Astronaut
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#collectable" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Collectable
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#constructionworkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ConstructionWorkers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#creature" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creature
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rideablecreature" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RideableCreature
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#criminal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Criminal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#enforcer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enforcer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#enforcer_water" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enforcer_Water
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#enforcer_forest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enforcer_Forest
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#firemen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Firemen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#foodworkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FoodWorkers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#garageworkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GarageWorkers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#garbageworkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GarbageWorkers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hospitalworkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HospitalWorkers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#martialartist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MartialArtist
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#miners" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Miners
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pedestrian" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pedestrian
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pedestrian_harbour" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pedestrian_Harbour
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pedestrian_farmlands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pedestrian_Farmlands
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pedestrian_beach" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pedestrian_Beach
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#postworkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PostWorkers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#professionaldrivers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ProfessionalDrivers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#security" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Security
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#special" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Special
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#streetperformers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        StreetPerformers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#trainworkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TrainWorkers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#misc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Misc
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hotspot-icons/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HotSpot Icons
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../flags/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Common #Flags
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#player" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Player
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#airportstaff" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AirportStaff
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#animatronics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Animatronics
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#astronaut" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Astronaut
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#collectable" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Collectable
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#constructionworkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ConstructionWorkers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#creature" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creature
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rideablecreature" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RideableCreature
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#criminal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Criminal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#enforcer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enforcer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#enforcer_water" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enforcer_Water
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#enforcer_forest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enforcer_Forest
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#firemen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Firemen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#foodworkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FoodWorkers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#garageworkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GarageWorkers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#garbageworkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GarbageWorkers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hospitalworkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HospitalWorkers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#martialartist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MartialArtist
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#miners" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Miners
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pedestrian" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pedestrian
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pedestrian_harbour" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pedestrian_Harbour
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pedestrian_farmlands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pedestrian_Farmlands
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pedestrian_beach" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pedestrian_Beach
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#postworkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PostWorkers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#professionaldrivers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ProfessionalDrivers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#security" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Security
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#special" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Special
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#streetperformers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        StreetPerformers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#trainworkers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TrainWorkers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#misc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Misc
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="character-types-subtypes">Character Types &amp; SubTypes</h1>
+<p>Valid <code>charType</code> (section headings) and <code>subType</code> values for <a href="../../specifics/characters/#obtaining-spawning-characters">CreateAICharacter()</a>, extracted from <code>STUFF/AI/AITYPES.TXT</code>.</p>
+<p>You can also pass <code>"Random"</code> as <code>subType</code> to pick a random character from that <code>charType</code>.</p>
+<h2 id="player">Player</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>PlayerCop</code></td>
+<td style="text-align: left;"><code>Cop</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PlayerRobber</code></td>
+<td style="text-align: left;"><code>Robber</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PlayerMiner</code></td>
+<td style="text-align: left;"><code>Miner</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PlayerFarmer</code></td>
+<td style="text-align: left;"><code>Farmer</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PlayerFireman</code></td>
+<td style="text-align: left;"><code>Fireman</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PlayerWorker</code></td>
+<td style="text-align: left;"><code>Construction_LEGOCityConstructionWorker</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PlayerAstronaut</code></td>
+<td style="text-align: left;"><code>Astronaut</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ChaseMcCain</code></td>
+<td style="text-align: left;"><code>Civilian_ChaseMcCain</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="airportstaff">AirportStaff</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>AirPilot</code></td>
+<td style="text-align: left;"><code>Civilian_AirlinePilot</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AirHost</code></td>
+<td style="text-align: left;"><code>Civilian_AirlineHost</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AirHostess</code></td>
+<td style="text-align: left;"><code>Civilian_AirlineHostess</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AirportStaffA</code></td>
+<td style="text-align: left;"><code>NPC_AirportStaff01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AirportStaffB</code></td>
+<td style="text-align: left;"><code>NPC_AirportStaff02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AirportStaffC</code></td>
+<td style="text-align: left;"><code>NPC_AirportStaff03</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AirportStaffD</code></td>
+<td style="text-align: left;"><code>NPC_AirportStaff04</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BaggageHandler</code></td>
+<td style="text-align: left;"><code>Mission_BaggageHandler</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="animatronics">Animatronics</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>CrazyScientist</code></td>
+<td style="text-align: left;"><code>NPC_Animatronics_CrazyScientist</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SpaceMan</code></td>
+<td style="text-align: left;"><code>NPC_Animatronics_Spaceman</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CaveMan</code></td>
+<td style="text-align: left;"><code>NPC_Animatronics_Caveman</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ForestMan</code></td>
+<td style="text-align: left;"><code>NPC_Animatronics_Forestman</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>TribalChief</code></td>
+<td style="text-align: left;"><code>NPC_Animatronics_TribalChief</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>TribalHunter</code></td>
+<td style="text-align: left;"><code>NPC_Animatronics_TribalHunter</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Abelincoln</code></td>
+<td style="text-align: left;"><code>Abelincoln</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="astronaut">Astronaut</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>AstronautA</code></td>
+<td style="text-align: left;"><code>NPC_Astronaut01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AstronautB</code></td>
+<td style="text-align: left;"><code>NPC_Astronaut02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>EvilAstronaut</code></td>
+<td style="text-align: left;"><code>Astronaut_EvilAstronaut</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AstronautBuddy</code></td>
+<td style="text-align: left;"><code>Buddy_Astronaut</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MissionController1</code></td>
+<td style="text-align: left;"><code>NPC_MissionController01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MissionController2</code></td>
+<td style="text-align: left;"><code>NPC_MissionController02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AstronautScientist</code></td>
+<td style="text-align: left;"><code>Astronaut_Scientist</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Scientist01</code></td>
+<td style="text-align: left;"><code>NPC_Scientist01</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="collectable">Collectable</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>Mummy</code></td>
+<td style="text-align: left;"><code>Collect_3-13_Mummy</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Tribal_Hunter</code></td>
+<td style="text-align: left;"><code>Collect_1-01_TribalHunter</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Cheerleader</code></td>
+<td style="text-align: left;"><code>Collect_1-02_Cheerleader</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Cave_man</code></td>
+<td style="text-align: left;"><code>Collect_1-03_Caveman</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CircusClown</code></td>
+<td style="text-align: left;"><code>Collect_1-04_CircusClown</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Zombie</code></td>
+<td style="text-align: left;"><code>Collect_1-05_Zombie</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Robot</code></td>
+<td style="text-align: left;"><code>Collect_1-07_Robot</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DemolitionDummy</code></td>
+<td style="text-align: left;"><code>Collect_1-08_DemolitionDummy</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Magician</code></td>
+<td style="text-align: left;"><code>Collect_1-09_Magician</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SuperWrestler</code></td>
+<td style="text-align: left;"><code>Collect_1-10_SuperWrestler</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Ninja</code></td>
+<td style="text-align: left;"><code>Collect_1-12_Ninja</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Space_man</code></td>
+<td style="text-align: left;"><code>Collect_1-13_Spaceman</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Forest_man</code></td>
+<td style="text-align: left;"><code>Collect_1-14_Forestman</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DeepSeaDiver</code></td>
+<td style="text-align: left;"><code>Collect_1-15_DeepSeaDiver</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Cowboy</code></td>
+<td style="text-align: left;"><code>Collect_1-16_Cowboy</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Weightlifter</code></td>
+<td style="text-align: left;"><code>Collect_2-01_Weightlifter</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Maracaman</code></td>
+<td style="text-align: left;"><code>Collect_2-02_MaracaMan</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PopStar</code></td>
+<td style="text-align: left;"><code>Collect_2-03_PopStar</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Skier</code></td>
+<td style="text-align: left;"><code>Collect_2-04_Skier</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DiscoDude</code></td>
+<td style="text-align: left;"><code>Collect_2-05_DiscoDude</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>KarateMaster</code></td>
+<td style="text-align: left;"><code>Collect_2-06_KarateMaster</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Pharaoh</code></td>
+<td style="text-align: left;"><code>Collect_2-08_Pharaoh</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SpartanWarrior</code></td>
+<td style="text-align: left;"><code>Collect_2-09_SpartanWarrior</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Ringmaster</code></td>
+<td style="text-align: left;"><code>Collect_2-10_Ringmaster</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Vampire</code></td>
+<td style="text-align: left;"><code>Collect_2-11_Vampire</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Explorer</code></td>
+<td style="text-align: left;"><code>Collect_2-13_Explorer</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Tribal_Chief</code></td>
+<td style="text-align: left;"><code>Collect_3-01_TribalChief</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SamuraiWarrior</code></td>
+<td style="text-align: left;"><code>Collect_3-02_SamuraiWarrior</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Pilot</code></td>
+<td style="text-align: left;"><code>Collect_3-03_Pilot</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Fisherman</code></td>
+<td style="text-align: left;"><code>Collect_3-04_Fisherman</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SpaceVillain</code></td>
+<td style="text-align: left;"><code>Collect_3-05_SpaceVillain</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Snowboarder</code></td>
+<td style="text-align: left;"><code>Collect_3-06_Snowboarder</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>HulaDancer</code></td>
+<td style="text-align: left;"><code>Collect_3-07_HulaDancer</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Elf</code></td>
+<td style="text-align: left;"><code>Collect_3-10_Elf</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SumoWrestler</code></td>
+<td style="text-align: left;"><code>Collect_3-11_SumoWrestler</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Alien</code></td>
+<td style="text-align: left;"><code>Collect_3-12_Alien</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>TennisPlayer</code></td>
+<td style="text-align: left;"><code>Collect_3-14_TennisPlayer</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BaseballPlayer</code></td>
+<td style="text-align: left;"><code>Collect_3-15_BaseballPlayer</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GorillaSuitGuy</code></td>
+<td style="text-align: left;"><code>Collect_3-16_GorillaSuitGuy</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Viking</code></td>
+<td style="text-align: left;"><code>Collect_4-01_Viking</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>HockeyPlayer</code></td>
+<td style="text-align: left;"><code>Collect_4-02_HockeyPlayer</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Werewolf</code></td>
+<td style="text-align: left;"><code>Collect_4-03_Werewolf</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Artist</code></td>
+<td style="text-align: left;"><code>Collect_4-04_Artist</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Crazy_Scientist</code></td>
+<td style="text-align: left;"><code>Collect_4-08_CrazyScientist</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Musketeer</code></td>
+<td style="text-align: left;"><code>Collect_4-10_Musketeer</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>TheMonster</code></td>
+<td style="text-align: left;"><code>Collect_4-11_TheMonster</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>IceSkater</code></td>
+<td style="text-align: left;"><code>Collect_4-12_IceSkater</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>HazmatGuy</code></td>
+<td style="text-align: left;"><code>Collect_4-13_HazmatGuy</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Boxer</code></td>
+<td style="text-align: left;"><code>Collect_5-02_Boxer</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CaveWoman</code></td>
+<td style="text-align: left;"><code>Collect_5-03_CaveWoman</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FitnessDancer</code></td>
+<td style="text-align: left;"><code>Collect_5-04_FitnessDancer</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Detective</code></td>
+<td style="text-align: left;"><code>Collect_5-05_Detective</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DinosaurSuitMan</code></td>
+<td style="text-align: left;"><code>Collect_5-06_DinosaurSuitMan</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Eskimo</code></td>
+<td style="text-align: left;"><code>Collect_5-07_Eskimo</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Gangster</code></td>
+<td style="text-align: left;"><code>Collect_5-08_Gangster</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GrenadierGuard</code></td>
+<td style="text-align: left;"><code>Collect_5-09_GrenadierGuard</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Lumberjack</code></td>
+<td style="text-align: left;"><code>Collect_5-10_Lumberjack</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MaleSnowboarder</code></td>
+<td style="text-align: left;"><code>Collect_5-11_MaleSnowboarder</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Murmillo</code></td>
+<td style="text-align: left;"><code>Collect_5-12_Murmillo</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Zookeeper</code></td>
+<td style="text-align: left;"><code>Collect_5-14_Zookeeper</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GreyAlien</code></td>
+<td style="text-align: left;"><code>Collect_6-01_GreyAlien</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Bandit</code></td>
+<td style="text-align: left;"><code>Collect_6-02_Bandit</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Butcher</code></td>
+<td style="text-align: left;"><code>Collect_6-03_Butcher</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Galaxy</code></td>
+<td style="text-align: left;"><code>Collect_6-05_Galaxy</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Highlander</code></td>
+<td style="text-align: left;"><code>Collect_6-07_Highlander</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Mechanic</code></td>
+<td style="text-align: left;"><code>Collect_6-09_Mechanic</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Minotaur</code></td>
+<td style="text-align: left;"><code>Collect_6-10_Minotaur</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Roman</code></td>
+<td style="text-align: left;"><code>Collect_6-12_Roman</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FemaleSkater</code></td>
+<td style="text-align: left;"><code>Collect_6-13_FemaleSkater</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Sleepy</code></td>
+<td style="text-align: left;"><code>Collect_6-14_Sleepy</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Surgeon</code></td>
+<td style="text-align: left;"><code>Collect_6-16_Surgeon</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="constructionworkers">ConstructionWorkers</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>Worker</code></td>
+<td style="text-align: left;"><code>Construction_LEGOCityConstructionWorker</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Foreman</code></td>
+<td style="text-align: left;"><code>Construction_ConstructionForeman</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ConstructionWorker1</code></td>
+<td style="text-align: left;"><code>Construction_Worker01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ConstructionWorker4</code></td>
+<td style="text-align: left;"><code>Construction_Worker04</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="creature">Creature</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>Crocodile</code></td>
+<td style="text-align: left;"><code>Crocodile</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Cat</code></td>
+<td style="text-align: left;"><code>Cat</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Dog</code></td>
+<td style="text-align: left;"><code>Dog</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Crow</code></td>
+<td style="text-align: left;"><code>Crow</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Dragon</code></td>
+<td style="text-align: left;"><code>Courtyard_Dragon</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Seagull</code></td>
+<td style="text-align: left;"><code>Seagull</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Shark</code></td>
+<td style="text-align: left;"><code>Shark</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Bear</code></td>
+<td style="text-align: left;"><code>Bear</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Canary</code></td>
+<td style="text-align: left;"><code>Canary</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Cow</code></td>
+<td style="text-align: left;"><code>Cow</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Rat</code></td>
+<td style="text-align: left;"><code>Rat</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Goat</code></td>
+<td style="text-align: left;"><code>Goat</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Chicken</code></td>
+<td style="text-align: left;"><code>Chicken</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Bat</code></td>
+<td style="text-align: left;"><code>Bat</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Rabbit</code></td>
+<td style="text-align: left;"><code>Rabbit</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Duck</code></td>
+<td style="text-align: left;"><code>Duck</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Frog</code></td>
+<td style="text-align: left;"><code>Frog</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Spider</code></td>
+<td style="text-align: left;"><code>Spider_Small</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Crab</code></td>
+<td style="text-align: left;"><code>LEGO_CRAB</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Owl</code></td>
+<td style="text-align: left;"><code>Owl</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Bug</code></td>
+<td style="text-align: left;"><code>Bug</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Pigeon</code></td>
+<td style="text-align: left;"><code>Pigeon</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="rideablecreature">RideableCreature</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>Pig</code></td>
+<td style="text-align: left;"><code>Pig</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Horse_Brown</code></td>
+<td style="text-align: left;"><code>Horse_brown</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Horse</code></td>
+<td style="text-align: left;"><code>Horse</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Behemoth</code></td>
+<td style="text-align: left;"><code>Novelty_Behemoth</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Megafig</code></td>
+<td style="text-align: left;"><code>Novelty_Megafig</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Uber_Behemoth</code></td>
+<td style="text-align: left;"><code>Uber_Behemoth</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BeachBall_Char</code></td>
+<td style="text-align: left;"><code>Novelty_Beachball</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GreyBall_Char</code></td>
+<td style="text-align: left;"><code>Novelty_GreyBall</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>WhiteBall_Char</code></td>
+<td style="text-align: left;"><code>Novelty_WhiteBall</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RockBall_Char</code></td>
+<td style="text-align: left;"><code>Novelty_RockBall</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FreezeBall_Char</code></td>
+<td style="text-align: left;"><code>Novelty_FreezeBall</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MagmaBall_Char</code></td>
+<td style="text-align: left;"><code>Novelty_MagmaBall</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MoonBall_Char</code></td>
+<td style="text-align: left;"><code>Space_MoonBall</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="criminal">Criminal</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>robber</code></td>
+<td style="text-align: left;"><code>NPC_Robber04</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>robberB</code></td>
+<td style="text-align: left;"><code>NPC_Robber01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>robberC</code></td>
+<td style="text-align: left;"><code>NPC_Robber02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>robberD</code></td>
+<td style="text-align: left;"><code>NPC_Robber03</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RobberE</code></td>
+<td style="text-align: left;"><code>Robber_BlackwellHenchman</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RobberF</code></td>
+<td style="text-align: left;"><code>Robber_BlackwellSecurityGuard</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RobberG</code></td>
+<td style="text-align: left;"><code>Robber_ClownRobber</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ChanGang01</code></td>
+<td style="text-align: left;"><code>NPC_ChanGang01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ChanGang02</code></td>
+<td style="text-align: left;"><code>NPC_ChanGang02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Prisoner01</code></td>
+<td style="text-align: left;"><code>NPC_Prisoner01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Prisoner02</code></td>
+<td style="text-align: left;"><code>NPC_Prisoner02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Prisoner03</code></td>
+<td style="text-align: left;"><code>NPC_Prisoner03</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Prisoner04</code></td>
+<td style="text-align: left;"><code>NPC_Prisoner04</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Prisoner05</code></td>
+<td style="text-align: left;"><code>NPC_Prisoner05</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ClownRobber01</code></td>
+<td style="text-align: left;"><code>NPC_ClownRobber01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ClownRobber02</code></td>
+<td style="text-align: left;"><code>NPC_ClownRobber02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Activist01</code></td>
+<td style="text-align: left;"><code>NPC_Activist01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Activist02</code></td>
+<td style="text-align: left;"><code>NPC_Activist02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Activist03</code></td>
+<td style="text-align: left;"><code>NPC_Activist03</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RobberYFronts</code></td>
+<td style="text-align: left;"><code>NPC_RobberYFronts</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RobberYFronts2</code></td>
+<td style="text-align: left;"><code>NPC_RobberYFronts2</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SnakesSquealer</code></td>
+<td style="text-align: left;"><code>Robber_SnakesSquealer</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ChanGangStrong</code></td>
+<td style="text-align: left;"><code>Robber_ChanGangStrong</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FuChanGang</code></td>
+<td style="text-align: left;"><code>Robber_FuChanGang</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BlackwellSecurityGuard01</code></td>
+<td style="text-align: left;"><code>NPC_BlackwellSecurityGuard01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BlackwellSecurityGuard02</code></td>
+<td style="text-align: left;"><code>NPC_BlackwellSecurityGuard02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BlackwellHenchman01</code></td>
+<td style="text-align: left;"><code>NPC_BlackwellHenchman01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Prisoner05_Handover</code></td>
+<td style="text-align: left;"><code>NPC_Prisoner05_Handover</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RobberPrisoner</code></td>
+<td style="text-align: left;"><code>Robber_Prisoner</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>VinnieGang01</code></td>
+<td style="text-align: left;"><code>NPC_VinnieGang01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>VinnieGang02</code></td>
+<td style="text-align: left;"><code>NPC_VinnieGang02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>VinnieGang03</code></td>
+<td style="text-align: left;"><code>NPC_VinnieGang03</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BuckyButler</code></td>
+<td style="text-align: left;"><code>Robber_BuckyButler</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Activist02_SoftToy</code></td>
+<td style="text-align: left;"><code>NPC_Activist02_SoftToy</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ClownRobber02_AI</code></td>
+<td style="text-align: left;"><code>NPC_ClownRobber02_AI</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SecurityBlackwell</code></td>
+<td style="text-align: left;"><code>NPC_SecurityBlackwell</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SecurityBlackwell02</code></td>
+<td style="text-align: left;"><code>NPC_SecurityBlackwell02</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="enforcer">Enforcer</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>CopA</code></td>
+<td style="text-align: left;"><code>NPC_Cop01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CopB</code></td>
+<td style="text-align: left;"><code>NPC_Cop02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CopC</code></td>
+<td style="text-align: left;"><code>NPC_Cop03</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CopD</code></td>
+<td style="text-align: left;"><code>NPC_Cop04</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CopE</code></td>
+<td style="text-align: left;"><code>NPC_Cop05</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>OfficerMale</code></td>
+<td style="text-align: left;"><code>Cop_LEGOCityCopMale</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FemaleOfficer</code></td>
+<td style="text-align: left;"><code>Cop_LEGOCityCopFemale</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>TrafficCop</code></td>
+<td style="text-align: left;"><code>Collect_2-12_TrafficCop</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>TraineeCop</code></td>
+<td style="text-align: left;"><code>NPC_CopTraining01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CopCleaner</code></td>
+<td style="text-align: left;"><code>NPC_CopCleaner</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Chuck</code></td>
+<td style="text-align: left;"><code>Cop_Chuck</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="enforcer_water">Enforcer_Water</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>CoastGuardA</code></td>
+<td style="text-align: left;"><code>NPC_CoastGuard01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CoastGuardB</code></td>
+<td style="text-align: left;"><code>NPC_CoastGuard02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CoastGuardC</code></td>
+<td style="text-align: left;"><code>NPC_CoastGuard03</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CoastGuardD</code></td>
+<td style="text-align: left;"><code>NPC_CoastGuard04</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>HarbourCop</code></td>
+<td style="text-align: left;"><code>NPC_HarbourCop01</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="enforcer_forest">Enforcer_Forest</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>ForestRanger</code></td>
+<td style="text-align: left;"><code>Cop_ForestRanger</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ForestRangerA</code></td>
+<td style="text-align: left;"><code>NPC_ForestRanger01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ForestRangerB</code></td>
+<td style="text-align: left;"><code>NPC_ForestRanger02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ForestRangerC</code></td>
+<td style="text-align: left;"><code>NPC_ForestRanger03</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="firemen">Firemen</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>FiremanA</code></td>
+<td style="text-align: left;"><code>NPC_Fireman01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FiremanB</code></td>
+<td style="text-align: left;"><code>NPC_Fireman02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FiremanC</code></td>
+<td style="text-align: left;"><code>NPC_Fireman03</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FiremanD</code></td>
+<td style="text-align: left;"><code>NPC_Fireman04</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FiremanE</code></td>
+<td style="text-align: left;"><code>NPC_Fireman05</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FiremanF</code></td>
+<td style="text-align: left;"><code>NPC_Fireman06</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="foodworkers">FoodWorkers</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>Chef</code></td>
+<td style="text-align: left;"><code>Civilian_Chef</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="garageworkers">GarageWorkers</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>GarageWorker</code></td>
+<td style="text-align: left;"><code>Civilian_GarageWorker</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PetrolWorker</code></td>
+<td style="text-align: left;"><code>Civilian_PetrolWorker</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="garbageworkers">GarbageWorkers</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>GarbageManA</code></td>
+<td style="text-align: left;"><code>Civilian_GarbageMan</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GarbageManB</code></td>
+<td style="text-align: left;"><code>GarbageMan02</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="hospitalworkers">HospitalWorkers</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>Doctor</code></td>
+<td style="text-align: left;"><code>Civilian_Doctor</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Nurse</code></td>
+<td style="text-align: left;"><code>Collect_1-11_Nurse</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Paramedic</code></td>
+<td style="text-align: left;"><code>Mission_Paramedic</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DoctorA</code></td>
+<td style="text-align: left;"><code>NPC_Doctor01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DoctorB</code></td>
+<td style="text-align: left;"><code>NPC_Doctor02</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="martialartist">MartialArtist</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>BlackBelt</code></td>
+<td style="text-align: left;"><code>NPC_KarateChampBlack</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BrownBelt</code></td>
+<td style="text-align: left;"><code>NPC_KarateChampBrown</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>WhiteBelt</code></td>
+<td style="text-align: left;"><code>NPC_KarateWeak</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>StrongMan</code></td>
+<td style="text-align: left;"><code>NPC_KarateStrong</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="miners">Miners</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>Miner</code></td>
+<td style="text-align: left;"><code>Miner_MiningTechnician</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Manager</code></td>
+<td style="text-align: left;"><code>Miner_Manager</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MinerA</code></td>
+<td style="text-align: left;"><code>Miner_Miner01</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="pedestrian">Pedestrian</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>FemaleA</code></td>
+<td style="text-align: left;"><code>NPC_CitizenFemale01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FemaleB</code></td>
+<td style="text-align: left;"><code>NPC_CitizenFemale02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FemaleC</code></td>
+<td style="text-align: left;"><code>NPC_CitizenFemale03</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FemaleD</code></td>
+<td style="text-align: left;"><code>NPC_CitizenFemale04</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FemaleE</code></td>
+<td style="text-align: left;"><code>NPC_CitizenFemale05</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FemaleF</code></td>
+<td style="text-align: left;"><code>NPC_CitizenFemale06</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FemaleG</code></td>
+<td style="text-align: left;"><code>NPC_CitizenFemale07</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FemaleH</code></td>
+<td style="text-align: left;"><code>NPC_CitizenFemale08</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MaleA</code></td>
+<td style="text-align: left;"><code>NPC_CitizenMale01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MaleB</code></td>
+<td style="text-align: left;"><code>NPC_CitizenMale02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MaleC</code></td>
+<td style="text-align: left;"><code>NPC_CitizenMale03</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MaleD</code></td>
+<td style="text-align: left;"><code>NPC_CitizenMale04</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MaleE</code></td>
+<td style="text-align: left;"><code>NPC_CitizenMale05</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MaleF</code></td>
+<td style="text-align: left;"><code>NPC_CitizenMale06</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MaleH</code></td>
+<td style="text-align: left;"><code>NPC_CitizenMale07</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MaleG</code></td>
+<td style="text-align: left;"><code>NPC_CitizenMale08</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BusinessManA</code></td>
+<td style="text-align: left;"><code>NPC_BusinessMan</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BusinessManB</code></td>
+<td style="text-align: left;"><code>NPC_BusinessMan</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BusinessManC</code></td>
+<td style="text-align: left;"><code>NPC_BusinessMan</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BusinessManD</code></td>
+<td style="text-align: left;"><code>NPC_BusinessMan</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BusinessManE</code></td>
+<td style="text-align: left;"><code>NPC_BusinessMan</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PizzaBoy</code></td>
+<td style="text-align: left;"><code>Mission_PizzaDeliveryBoy</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DJ_A</code></td>
+<td style="text-align: left;"><code>NPC_RadioDJ01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DJ_B</code></td>
+<td style="text-align: left;"><code>NPC_RadioDJ02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>TaxiDriver</code></td>
+<td style="text-align: left;"><code>Mission_TaxiDriver</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RadioNewsReader</code></td>
+<td style="text-align: left;"><code>NPC_RadioNewsReader</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>StreetRacer</code></td>
+<td style="text-align: left;"><code>Civilian_StreetRacer</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MaintenanceWorker</code></td>
+<td style="text-align: left;"><code>Civilian_MaintenanceWorker</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Papperazzi</code></td>
+<td style="text-align: left;"><code>Mission_Papperazzi</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Skater</code></td>
+<td style="text-align: left;"><code>Collect_1-06_Skater</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>StreetSkater</code></td>
+<td style="text-align: left;"><code>Collect_4-06_StreetSkater</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Graduate</code></td>
+<td style="text-align: left;"><code>Collect_5-13_UniversityGraduate</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Bouncer</code></td>
+<td style="text-align: left;"><code>Civilian_Bouncer</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AnchorMan</code></td>
+<td style="text-align: left;"><code>NPC_AnchorMan</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FilmStar</code></td>
+<td style="text-align: left;"><code>NPC_FilmStar</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="pedestrian_harbour">Pedestrian_Harbour</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>HarbourWorker</code></td>
+<td style="text-align: left;"><code>Civilian_HarbourWorker</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DocksCraneDriver</code></td>
+<td style="text-align: left;"><code>Civilian_DocksCraneDriver</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DocksForeman</code></td>
+<td style="text-align: left;"><code>Civilian_DocksForeman</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Sailor</code></td>
+<td style="text-align: left;"><code>Collect_4-09_Sailor</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>HarbourWorker_Handover</code></td>
+<td style="text-align: left;"><code>Civilian_HarbourWorker_Handover</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="pedestrian_farmlands">Pedestrian_Farmlands</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>FarmWorker</code></td>
+<td style="text-align: left;"><code>Farmer_FarmWorker</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Hillbilly</code></td>
+<td style="text-align: left;"><code>Farmer_Hillbilly</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FarmerA</code></td>
+<td style="text-align: left;"><code>NPC_Farmer01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FarmerB</code></td>
+<td style="text-align: left;"><code>NPC_Farmer02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FarmerC</code></td>
+<td style="text-align: left;"><code>NPC_Farmer03</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FarmerBuddy</code></td>
+<td style="text-align: left;"><code>Buddy_Farmer</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="pedestrian_beach">Pedestrian_Beach</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>Lifeguard</code></td>
+<td style="text-align: left;"><code>Collect_2-14_Lifeguard</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Surfer</code></td>
+<td style="text-align: left;"><code>Collect_2-07_Surfer</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SurferGirl</code></td>
+<td style="text-align: left;"><code>Collect_4-05_SurferGirl</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SurferDude</code></td>
+<td style="text-align: left;"><code>NPC_SurferDude</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="postworkers">PostWorkers</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>MailMan</code></td>
+<td style="text-align: left;"><code>Civilian_MailMan</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="professionaldrivers">ProfessionalDrivers</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>BusDriver</code></td>
+<td style="text-align: left;"><code>Civilian_BusDriver</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BusDriver2</code></td>
+<td style="text-align: left;"><code>NPC_Busdriver01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>LimoDriver</code></td>
+<td style="text-align: left;"><code>Mission_LimoDriver</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>TowTruckDriver</code></td>
+<td style="text-align: left;"><code>Mission_TowTruckDriver</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RaceCarDriver</code></td>
+<td style="text-align: left;"><code>Collect_3-08_RaceCarDriver</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="security">Security</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>SecurityGuardA</code></td>
+<td style="text-align: left;"><code>Cop_SecurityGuard</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SecurityGuardB</code></td>
+<td style="text-align: left;"><code>NPC_SecurityGuard01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SecurityGuardC</code></td>
+<td style="text-align: left;"><code>NPC_SecurityGuard02</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PrisonGuard01</code></td>
+<td style="text-align: left;"><code>NPC_PrisonGuard01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PrisonGuard02</code></td>
+<td style="text-align: left;"><code>NPC_PrisonGuard02</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="special">Special</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>BarrySmith</code></td>
+<td style="text-align: left;"><code>Civilian_BarrySmith</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BlueWhittaker</code></td>
+<td style="text-align: left;"><code>Robber_BlueWhittaker</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Brickett</code></td>
+<td style="text-align: left;"><code>Cop_Brickett</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ChanChuang</code></td>
+<td style="text-align: left;"><code>Robber_ChanChuang</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ShakyHarry</code></td>
+<td style="text-align: left;"><code>Cop_ShakyHarry</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DukeHuckleberry</code></td>
+<td style="text-align: left;"><code>Cop_DukeHuckleberry</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ElliePhillips</code></td>
+<td style="text-align: left;"><code>Cop_ElliePhillips</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ForrestBlackwell</code></td>
+<td style="text-align: left;"><code>Robber_ForrestBlackwell</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FrankHoney</code></td>
+<td style="text-align: left;"><code>Cop_FrankHoney</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Clutch</code></td>
+<td style="text-align: left;"><code>Cop_Clutch</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>JackHammer</code></td>
+<td style="text-align: left;"><code>Construction_JackHammer</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>JethroHayes</code></td>
+<td style="text-align: left;"><code>Farmer_JethroHayes</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>LuckyPete</code></td>
+<td style="text-align: left;"><code>Robber_LuckyPeteVinnieGang</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MayorGleeson</code></td>
+<td style="text-align: left;"><code>Civilian_MayorGleeson</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>NataliaKowalski</code></td>
+<td style="text-align: left;"><code>Civilian_NataliaKowalski</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>NataliaKowalski_HairDown</code></td>
+<td style="text-align: left;"><code>Civilian_NataliaKowalski_HairDown</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MarionDunby</code></td>
+<td style="text-align: left;"><code>Cop_MarionDunby</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GovernorStonewall</code></td>
+<td style="text-align: left;"><code>Robber_GovernorStonewall</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>HenrikKowalski</code></td>
+<td style="text-align: left;"><code>Astronaut_HenrikKowalski</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>HenrikKowalskiB</code></td>
+<td style="text-align: left;"><code>NPC_HenrikKowalski</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RexFury</code></td>
+<td style="text-align: left;"><code>Robber_RexFury</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DoorlockHomes</code></td>
+<td style="text-align: left;"><code>Cop_DoorlockHomes</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Studski</code></td>
+<td style="text-align: left;"><code>Cop_Studski</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CommanderTexCarver</code></td>
+<td style="text-align: left;"><code>Astronaut_CommanderTexCarver</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>VinniePappalardo</code></td>
+<td style="text-align: left;"><code>Robber_VinniePappalardo</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>VinniePappalardoTrack</code></td>
+<td style="text-align: left;"><code>Robber_VinniePappalardoTrack</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>DrWhatsit</code></td>
+<td style="text-align: left;"><code>Cop_DrWhatsit</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RamonGutierrez_Delgardo</code></td>
+<td style="text-align: left;"><code>Fireman_RamonGutierrez-Delgardo</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>BeaHeckerson</code></td>
+<td style="text-align: left;"><code>Civilian_BeaHeckerson</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PoliceChief</code></td>
+<td style="text-align: left;"><code>PoliceChief</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MargeHeckerson</code></td>
+<td style="text-align: left;"><code>Civilian_MargeHeckerson</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CorneliusBurns</code></td>
+<td style="text-align: left;"><code>Fireman_CorneliusBurns</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>RexGang01</code></td>
+<td style="text-align: left;"><code>NPC_RexGang01</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>JimmyGrossman</code></td>
+<td style="text-align: left;"><code>Robber_JimmyGrossmanRexGang</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SpikeyDon</code></td>
+<td style="text-align: left;"><code>Robber_SpikeyDonRexGang</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Submarine_Captain</code></td>
+<td style="text-align: left;"><code>NPC_SubmarineCaptain</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Cone</code></td>
+<td style="text-align: left;"><code>NPC_VinnieGangCone</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CaptainBluffbeard</code></td>
+<td style="text-align: left;"><code>Civilian_CaptainBluffbeard</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>NataliaDisguise</code></td>
+<td style="text-align: left;"><code>NPC_NataliaDisguise</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>MoeDeLuca</code></td>
+<td style="text-align: left;"><code>Robber_MoeDeLuca</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Liberace</code></td>
+<td style="text-align: left;"><code>NPC_Liberace</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>OldQiang</code></td>
+<td style="text-align: left;"><code>NPC_OldQiang</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ForestBlackwellFormal</code></td>
+<td style="text-align: left;"><code>Robber_ForrestBlackwellFormal</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ForestBlackwellTuxedo</code></td>
+<td style="text-align: left;"><code>Robber_ForrestBlackwellTuxedo</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>FrankHoney_Speedo</code></td>
+<td style="text-align: left;"><code>Cop_FrankHoney_Speedo</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>EddieJoJo</code></td>
+<td style="text-align: left;"><code>Robber_EddieJoJoRexGang</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SpecialPlayerFarmer</code></td>
+<td style="text-align: left;"><code>Farmer</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>AlbertSpindlerouter</code></td>
+<td style="text-align: left;"><code>Construction_AlbrechtSpindlerouter</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Bobomb</code></td>
+<td style="text-align: left;"><code>Mario_BOB-OMB</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Piranha_plant</code></td>
+<td style="text-align: left;"><code>Mario_Piranha_plant</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SalvatoreCalzone</code></td>
+<td style="text-align: left;"><code>NPC_SalvatoreCalzone</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>CarloJerome</code></td>
+<td style="text-align: left;"><code>NPC_CarloJerome</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SpecialPlayerUndercover</code></td>
+<td style="text-align: left;"><code>Class_PoliceUndercover</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ForrestBlackwellAstronaut</code></td>
+<td style="text-align: left;"><code>Astronaut_ForrestBlackwell</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="streetperformers">StreetPerformers</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>Mime</code></td>
+<td style="text-align: left;"><code>Collect_2-15_Mime</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Rapper</code></td>
+<td style="text-align: left;"><code>Collect_3-09_Rapper</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>PunkRocker</code></td>
+<td style="text-align: left;"><code>Collect_4-14_PunkRocker</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>SoccerPlayer</code></td>
+<td style="text-align: left;"><code>Collect_4-07_SoccerPlayer</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="trainworkers">TrainWorkers</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>TrainDriver</code></td>
+<td style="text-align: left;"><code>Civilian_TrainDriver</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="misc">Misc</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><code>subType</code></th>
+<th style="text-align: left;">Model / Asset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>Fireman_Trampoline</code></td>
+<td style="text-align: left;"><code>Fireman_Trampoline</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Fireman_Hose</code></td>
+<td style="text-align: left;"><code>Fireman_Hose</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Curtains_Large</code></td>
+<td style="text-align: left;"><code>Curtains_Large</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Curtains_Small</code></td>
+<td style="text-align: left;"><code>Curtains_Small</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Rope</code></td>
+<td style="text-align: left;"><code>Rope</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<pre class="language-sf"><code>Character cFrank(CreateAICharacter("FrankHoney", "Special", pos, 0));</code></pre>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../vehicle-seats/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Vehicle Seats">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Vehicle Seats
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../hotspot-icons/" class="md-footer__link md-footer__link--next" aria-label="Next: HotSpot Icons">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                HotSpot Icons
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.indexes", "navigation.sections", "navigation.footer", "navigation.top", "content.code.copy", "content.tabs.link", "search.highlight"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/shiki-sf.js"></script>
+      
+    
+  </body>
+</html>
