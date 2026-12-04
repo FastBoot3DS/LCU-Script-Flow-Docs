@@ -29,6 +29,9 @@ markdown_extensions:
           class: language-sf
           format: !!python/name:pymdownx.superfences.fence_code_format
 
+extra_css:
+  - stylesheets/extra.css
+
 extra_javascript:
   - javascripts/shiki-sf.js
 
@@ -48,6 +51,7 @@ nav:
       - Arrays: specifics/arrays.md
       - CityArrays: specifics/city-arrays.md
       - Characters: specifics/characters.md
+      - Vehicles: specifics/vehicles.md
       - HotSpots: specifics/hotspots.md
       - WorldLevels: specifics/world-levels.md
       - Jobs: specifics/jobs.md
@@ -55,3 +59,9 @@ nav:
   - Legacy:
       - legacy/index.md
       - Functions & Actions: legacy/functions.md
+  - Reference:
+      - reference/index.md
+      - Vehicle Types & SubTypes: reference/vehicle-types.md
+      - Vehicle Colours: reference/vehicle-colours.md
+      - Character Types & SubTypes: reference/character-types.md
+      - HotSpot Icons: reference/hotspot-icons.md

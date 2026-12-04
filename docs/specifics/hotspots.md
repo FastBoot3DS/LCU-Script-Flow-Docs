@@ -6,8 +6,7 @@ The `HotSpot` type (ID `34`) is used to define interactive areas that can trigge
 
 | Action | Inputs | Output | Description |
 | :--- | :--- | :--- | :--- |
-| `HotSpot()` | `Text`, `WorldLevel` | `HotSpot` | Looks up or creates a `HotSpot` with the specified name and world level. |
-| `HotSpot()` | `Text` | `HotSpot` | Looks up or creates a `HotSpot` with the specified name in the current world level. |
+| `HotSpot()` | `Text` name, ? `WorldLevel` level | `HotSpot` | Looks up a `HotSpot` by name (optionally in a specific `WorldLevel`). |
 | `Position()` | `HotSpot` | `Position` | Retrieves the position of the specified `HotSpot`. |
 | `Text()` | `HotSpot` | `Text` | Retrieves the name of the specified `HotSpot`. |
 
@@ -15,25 +14,23 @@ The `HotSpot` type (ID `34`) is used to define interactive areas that can trigge
 
 | Action | Inputs | Output | Description |
 | :--- | :--- | :--- | :--- |
-| `HotSpot_SetIcon()` | `HotSpot`, `Text` | - | Sets the icon for the specified `HotSpot`. |
-| `HotSpot_SetActive()` | `HotSpot`, `Bool` | - | Sets the active state of the specified `HotSpot`. |
-| `HotSpot_SetAutoDisable()` | `HotSpot`, `Bool` | - | Sets whether the specified `HotSpot` should automatically disable after activation. |
-| `HotSpot_SetHaloVisible()` | `HotSpot`, `Bool` | - | Sets the visibility of the halo effect for the specified `HotSpot`. |
-| `HotSpot_Trigger()` | `HotSpot`, `Character` | - | Triggers the specified `HotSpot` for the given `Character`. |
-| `HotSpot_Trigger()` | `HotSpot` | - | Triggers the specified `HotSpot` without requiring a `Character`. |
+| `HotSpot_SetIcon()` | `HotSpot`, `Text` icon | - | Sets the icon for the specified `HotSpot` (see [HotSpot Icons](../reference/hotspot-icons.md)). |
+| `HotSpot_SetActive()` | `HotSpot`, `Bool` active | - | Sets the active state of the specified `HotSpot`. |
+| `HotSpot_SetAutoDisable()` | `HotSpot`, `Bool` autoDisable | - | Sets whether the specified `HotSpot` should automatically disable after activation. |
+| `HotSpot_SetHaloVisible()` | `HotSpot`, `Bool` visible | - | Sets the visibility of the halo effect for the specified `HotSpot`. |
+| `HotSpot_Trigger()` | `HotSpot`, ? `Character` char | - | Triggers the specified `HotSpot` (optionally for a specific `Character`). |
 | `HotSpot_Clear()` | `HotSpot` | - | Clears the specified `HotSpot`. |
-| `HotSpot_WaitForSafeGuard()` | `HotSpot`, `Bool` | - | Sets if specified `HotSpot` should wait for Safe Guard. |
-| `HotSpot_ScriptResponse()` | `HotSpot`, `Text` | - | Sets the script response for the specified `HotSpot`. |
+| `HotSpot_WaitForSafeGuard()` | `HotSpot`, `Bool` wait | - | Sets if specified `HotSpot` should wait for Safe Guard. |
+| `HotSpot_ScriptResponse()` | `HotSpot`, `Text` response | - | Sets the script response for the specified `HotSpot`. |
 | `HotSpot_NoCondition()` | `HotSpot` | - | Removes any conditions associated with the specified `HotSpot`. | 
-| `ContainsCharacter()` | `HotSpot`, `Character` | `Bool` | Checks if the specified `Character` is within the bounds of the `HotSpot`. |
-| `ContainsVehicle()` | `HotSpot`, `Vehicle` | `Bool` | Checks if the specified `Vehicle` is within the bounds of the `HotSpot`. |
+| `ContainsCharacter()` | `HotSpot`, `Character` char | `Bool` | Checks if the specified `Character` is within the bounds of the `HotSpot`. |
+| `ContainsVehicle()` | `HotSpot`, `Vehicle` veh | `Bool` | Checks if the specified `Vehicle` is within the bounds of the `HotSpot`. |
 
 ## HUD Marker
 
 | Action | Inputs | Output | Description |
 | :--- | :--- | :--- | :--- |
-| `SetHotSpot()` | `Area` | - | Shows the HUD marker at the specified `Area`. |
-| `SetHotSpot()` | — | - | Hides the HUD marker. |
+| `SetHotSpot()` | ? `Area` area | - | Shows the HUD marker at `area`, or hides it if omitted. |
 
 ## Example
 

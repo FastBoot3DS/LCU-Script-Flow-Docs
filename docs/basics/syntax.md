@@ -116,7 +116,7 @@ Built-in engine actions can be called directly or as methods on an object:
 
 ```sf
 vCar = CreateAIVehicle("Hero", "Enforcer", pos, 0);
-cPlayer1.EnterVehicle(vCar);
+cPlayer1.EnterVehicle(vCar, "Driver");
 ```
 
 Named parameters can also be passed with `:=` (or `=`):

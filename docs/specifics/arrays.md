@@ -2,10 +2,11 @@
 
 The `Array` type (ID `27`, internal class `SVarArray` / `ScriptArrayObject`) is a **typed, local dynamic array** in Script Flow.
 
-> **Important:**
-> - **Max 255 items** (`0`–`255`): the element count is stored in an 8-bit unsigned integer (`uint8_t`), so adding a 256th item wraps the count back to `0`.
-> - **Null check via `Bool`:** Converting an `Array` to `Bool` (e.g. `if (myArray)`) checks whether the array object exists (non-null), **not** whether `Size() > 0`.
-> - For a city/job-shared array that persists across scripts, see `CityArray` in [Variables & Scopes](../basics/variables.md#array-vs-cityarray).
+!!! warning "Important"
+
+    - **Max 255 items** (`0`–`255`): the element count is stored in an 8-bit unsigned integer (`uint8_t`), so adding a 256th item wraps the count back to `0`.
+    - **Null check via `Bool`:** Converting an `Array` to `Bool` (e.g. `if (myArray)`) checks whether the array object exists (non-null), **not** whether `Size() > 0`.
+    - For a city/job-shared array that persists across scripts, see `CityArray` in [Variables & Scopes](../basics/variables.md#array-vs-cityarray).
 
 ---
 
@@ -32,15 +33,15 @@ All `Array` operations can be called either as **global actions** (passing the `
 
 | Action | Inputs | Output | Description |
 | :--- | :--- | :--- | :--- |
-| `CreateArray()` | `Text` | `Array` | Creates a new typed array for the given element type name |
-| `CreateCopy()` | `Array` | `Array` | Creates a copy of an existing `Array` |
-| `Array()` | `Number` | `Array` | Number-to-Array conversion (always returns a null `Array`) |
-| `Add()` | `Array`, `Any` | — | Appends a value to the end of the array |
-| `Get()` | `Array`, `Number` | `Any` | Returns the element at the given zero-based index |
-| `Set()` | `Array`, `Number`, `Any` | — | Overwrites the element at the given zero-based index |
-| `Remove()` | `Array`, `Number` | — | Removes the element at the given zero-based index |
-| `Size()` | `Array` | `Number` | Returns the current number of elements |
-| `Clear()` | `Array` | — | Removes all elements from the array |
+| `CreateArray()` | `Text` typeName | `Array` | Creates a new typed array for the given element type name |
+| `CreateCopy()` | `Array` source | `Array` | Creates a copy of an existing `Array` |
+| `Array()` | `Number` value | `Array` | Number-to-Array conversion (always returns a null `Array`) |
+| `Add()` | `Array` arr, `Any` value | — | Appends a value to the end of the array |
+| `Get()` | `Array` arr, `Number` index | `Any` | Returns the element at the given zero-based index |
+| `Set()` | `Array` arr, `Number` index, `Any` value | — | Overwrites the element at the given zero-based index |
+| `Remove()` | `Array` arr, `Number` index | — | Removes the element at the given zero-based index |
+| `Size()` | `Array` arr | `Number` | Returns the current number of elements |
+| `Clear()` | `Array` arr | — | Removes all elements from the array |
 
 ---
 

@@ -19,15 +19,15 @@ waypoints = CityArray_Create("RaceWaypoints");
 
 | Action | Inputs | Output | Description |
 | :--- | :--- | :--- | :--- |
-| `CityArray_Create()` | `Text` | `CityArray` | Creates or looks up a named city array |
-| `CityArray_CreateCopy()` | `CityArray` | `CityArray` | Creates a copy of an existing `CityArray` |
-| `CityArray()` | `Number` | `CityArray` | Number-to-CityArray conversion |
-| `CityArray_Add()` | `CityArray`, `Any` | — | Appends a value to the end of the array |
-| `CityArray_Get()` | `CityArray`, `Number` | `Any` | Returns the element at the given zero-based index |
-| `CityArray_Set()` | `CityArray`, `Number`, `Any` | — | Overwrites the element at the given zero-based index |
-| `CityArray_Remove()` | `CityArray`, `Number` | — | Removes the element at the given zero-based index |
-| `CityArray_Size()` | `CityArray` | `Number` | Returns the current number of elements |
-| `CityArray_Clear()` | `CityArray` | — | Removes all elements from the array |
+| `CityArray_Create()` | `Text` name | `CityArray` | Creates or looks up a named city array |
+| `CityArray_CreateCopy()` | `CityArray` source | `CityArray` | Creates a copy of an existing `CityArray` |
+| `CityArray()` | `Number` value | `CityArray` | Number-to-CityArray conversion |
+| `CityArray_Add()` | `CityArray` arr, `Any` value | — | Appends a value to the end of the array |
+| `CityArray_Get()` | `CityArray` arr, `Number` index | `Any` | Returns the element at the given zero-based index |
+| `CityArray_Set()` | `CityArray` arr, `Number` index, `Any` value | — | Overwrites the element at the given zero-based index |
+| `CityArray_Remove()` | `CityArray` arr, `Number` index | — | Removes the element at the given zero-based index |
+| `CityArray_Size()` | `CityArray` arr | `Number` | Returns the current number of elements |
+| `CityArray_Clear()` | `CityArray` arr | — | Removes all elements from the array |
 
 ---
 

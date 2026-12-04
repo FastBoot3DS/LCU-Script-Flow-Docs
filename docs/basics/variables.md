@@ -41,18 +41,8 @@ Debug Bool showOverlay(false);
 
 Script Flow provides two container types:
 
-- **`Array`** — Typed dynamic array local to a script. **Max 255 items** (`0`–`255`; adding a 256th item wraps the `uint8_t` count back to `0`).
-- **`CityArray`** — City / job-shared array accessed through `CityArray_*` engine actions:
-
-| Action | Inputs | Output | Purpose |
-| :--- | :--- | :--- | :--- |
-| `CityArray_Create()` | `Text` | `CityArray` | Create or look up a named city array |
-| `CityArray_Add()` | `CityArray`, `Any` | — | Append an item |
-| `CityArray_Get()` | `CityArray`, `Number` | `Any` | Read item at index |
-| `CityArray_Set()` | `CityArray`, `Number`, `Any` | — | Overwrite item at index |
-| `CityArray_Size()` | `CityArray` | `Number` | Get current item count |
-| `CityArray_Remove()` | `CityArray`, `Number` | — | Remove item at index |
-| `CityArray_Clear()` | `CityArray` | — | Remove all items |
+- **[`Array`](../specifics/arrays.md)** — Typed dynamic array local to a script. **Max 255 items** (`0`–`255`; adding a 256th item wraps the `uint8_t` count back to `0`).
+- **[`CityArray`](../specifics/city-arrays.md)** — City / job-shared dynamic array looked up by name and shared across scripts.
 
 ```sf
 CityArray myList;

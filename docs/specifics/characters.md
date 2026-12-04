@@ -2,10 +2,6 @@
 
 The `Character` type (ID `8`, internal type `ApiCharacter*`) represents an in-game character — either a player or an AI NPC.
 
-Actions prefixed with `Character_` take a `Character` as their first parameter and can also be called as member methods (e.g. `cPlayer1.GetPosition()` or `Character_GetPosition(cPlayer1)`).
-
-> **Note:** Identifier parameters shown as `Text` below (such as character types, seat names, or abilities) are hashed internally as `Hash` values, so you can pass readable `"Strings"` directly or a `Hash` variable.
-
 ---
 
 ## Obtaining & Spawning Characters
@@ -13,13 +9,12 @@ Actions prefixed with `Character_` take a `Character` as their first parameter a
 | Action | Inputs | Output | Description |
 | :--- | :--- | :--- | :--- |
 | `GetCharacter()` | — | `Character` | Gets the current/default character |
-| `Character()` | `Text` | `Character` | Looks up a character by name |
-| `Character()` | `Text`, `WorldLevel` | `Character` | Looks up a character by name in a specific `WorldLevel` |
-| `CreateAICharacter()` | `Text`, `Text`, `Position`, `Number` | `Character` | Spawns an AI character at a position and rotation |
-| `NearestPlayer()` | `Position` | `Character` | Returns the closest player `Character` to a position |
-| `GetPartyMember()` | `Number` | `Character` | Returns a party member by index |
-| `Vehicle_GetDriver()` | `Vehicle` | `Character` | Returns the current driver of a `Vehicle` |
-| `Vehicle_GetOccupant()` | `Vehicle`, `Text` | `Character` | Returns the occupant in a specific seat |
+| `Character()` | `Text` name, ? `WorldLevel` level | `Character` | Looks up a character by name (optionally in a specific `WorldLevel`) |
+| `CreateAICharacter()` | `Text` subType, `Text` charType, `Position` pos, ? `Number` rot | `Character` | Spawns an AI character at `pos` (see [Character Types](../reference/character-types.md)) |
+| `NearestPlayer()` | `Position` pos | `Character` | Returns the closest player `Character` to `pos` |
+| `GetPartyMember()` | `Number` index | `Character` | Returns a party member by index |
+| `Vehicle_GetDriver()` | `Vehicle` v | `Character` | Returns the current driver of `v` |
+| `Vehicle_GetOccupant()` | `Vehicle` v, `Text` seat | `Character` | Returns the occupant in `seat` |
 
 ### `CreateAICharacter()`
 ```sf
@@ -28,7 +23,7 @@ Character CreateAICharacter(Text subType, Text charType, Position pos, Number ro
 // Example:
 Character cFrank(CreateAICharacter("FrankHoney", "Special", pos, 0));
 ```
-Spawns an AI character of `charType` / `subType` at `pos` facing `rot` (optional; defaults to `0`).
+Spawns an AI character of `charType` / `subType` at `pos` facing `rot` (optional; defaults to `0`). See [Character Types & SubTypes](../reference/character-types.md).
 
 ### `Vehicle_GetOccupant()`
 ```sf

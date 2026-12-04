@@ -2,19 +2,17 @@
 
 The `Job` type (ID `36`, internal class `SVarJob`) represents a handle to a mission/job node in the game's `JobManager` / `JobTree` hierarchy.
 
-Actions prefixed with `Job_` that take a `Job` as their first parameter can also be called as member methods (e.g. `job.Start()` or `Job_Start(job)`).
-
 ---
 
 ## Lookups & Conversions
 
 | Action | Inputs | Output | Description |
 | :--- | :--- | :--- | :--- |
-| `Job()` | `Text` | `Job` | Looks up a `Job` by name |
+| `Job()` | `Text` name | `Job` | Looks up a `Job` by name |
 | `Text()` | `Job` | `Text` | Gets the name of the specified `Job` |
 | `Job_This()` | — | `Job` | Returns the `Job` that owns the currently running script |
 | `Job_GetParent()` | `Job` | `Job` | Returns the parent `Job` in the job tree |
-| `Job_GetChild()` | `Job`, `Text` | `Job` | Finds a child `Job` by name under the specified `Job` |
+| `Job_GetChild()` | `Job`, `Text` childName | `Job` | Finds a child `Job` by name under the specified `Job` |
 | `Job_ExistsInLevel()` | `Job` | `Bool` | Checks if the specified `Job` exists in the current level |
 
 ---
@@ -27,9 +25,9 @@ Actions prefixed with `Job_` that take a `Job` as their first parameter can also
 | `Job_Stop()` | `Job` | — | Stops the specified `Job` |
 | `Job_IsRunning()` | `Job` | `Bool` | Checks if the specified `Job` is currently running |
 | `Job_InStartup()` | — | `Bool` | Returns `true` if the `JobManager` is currently in startup |
-| `Job_StartupLock()` | `Bool` | — | Takes (`true`) or releases (`false`) the startup lock for the current `Job` while in startup |
+| `Job_StartupLock()` | `Bool` lock | — | Takes (`true`) or releases (`false`) the startup lock for the current `Job` while in startup |
 | `Job_Break()` | — | — | Debug break hook (no-op in release builds) |
-| `Job_Debug()` | `Text` | — | Outputs a job debug message |
+| `Job_Debug()` | `Text` msg | — | Outputs a job debug message |
 
 ---
 
@@ -39,7 +37,7 @@ Jobs can acquire a shared mutex via `JobMutexComponent` to prevent conflicting j
 
 | Action | Inputs | Output | Description |
 | :--- | :--- | :--- | :--- |
-| `Job_LockMutex()` | `Job`, `Bool` | `Bool` | Locks (`true`) or unlocks (`false`) the mutex for `Job`; returns `true` on success |
+| `Job_LockMutex()` | `Job`, `Bool` lock | `Bool` | Locks (`true`) or unlocks (`false`) the mutex for `Job`; returns `true` on success |
 | `Job_HasMutex()` | `Job` | `Bool` | Checks if the specified `Job` currently holds the mutex |
 | `Job_IsMutexLocked()` | — | `Bool` | Returns `true` if the job mutex is currently locked |
 | `Job_GetMutexJob()` | — | `Job` | Returns the `Job` that currently holds the mutex |
@@ -50,11 +48,11 @@ Jobs can acquire a shared mutex via `JobMutexComponent` to prevent conflicting j
 
 | Action | Inputs | Output | Description |
 | :--- | :--- | :--- | :--- |
-| `Job_GetValue()` | `Job`, `Text` | `Any` | Reads a named job value (hashed internally as `Hash` or looked up by `Text`) |
-| `Job_SetValue()` | `Job`, `Text`, `Any` | — | Sets a named job value |
-| `Job_ScriptGetVar()` | `Job`, `Text` | `Any` | Reads a variable from the `Job`'s `ScriptContext` |
-| `Job_ScriptSetVar()` | `Job`, `Text`, `Any` | — | Sets a variable in the `Job`'s `ScriptContext` |
-| `Job_ScriptNotify()` | `Job`, `Text`, `#Flags` | — | Invokes a `Function` by name on the `Job`'s `ScriptContext` with optional arguments |
+| `Job_GetValue()` | `Job`, `Text` key | `Any` | Reads a named job value (hashed internally as `Hash` or looked up by `Text`) |
+| `Job_SetValue()` | `Job`, `Text` key, `Any` value | — | Sets a named job value |
+| `Job_ScriptGetVar()` | `Job`, `Text` varName | `Any` | Reads a variable from the `Job`'s `ScriptContext` |
+| `Job_ScriptSetVar()` | `Job`, `Text` varName, `Any` value | — | Sets a variable in the `Job`'s `ScriptContext` |
+| `Job_ScriptNotify()` | `Job`, `Text` funcName, ? `#Flags` args | — | Invokes a `Function` by name on the `Job`'s `ScriptContext` with optional arguments |
 
 ### `Job_ScriptNotify()`
 ```sf
